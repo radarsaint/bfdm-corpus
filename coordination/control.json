@@ -3,8 +3,8 @@
   "repo": "radarsaint/bfdm-corpus",
   "role": "HISTORICAL_ARCHIVE_AND_RESEARCH",
   "sibling_repo": "radarsaint/dnd-solo",
-  "last_verified_main": "a12d854c9089b9565d59f08552c11e61f185a4d7",
-  "verified_on": "2026-10-26",
+  "last_verified_main": "f672fd8b65c64fc2c375b84af3331ee32ac5658d",
+  "verified_on": "2026-12-06",
   "current_entrypoint": "PROJECT_CONTROL.md",
   "coordination_contract": "COORDINATION.md",
   "handoff_template": "coordination/HANDOFF_TEMPLATE.md",
@@ -26,15 +26,12 @@
     "visibility": "NOT_PART_OF_AUTHORITY"
   },
   "ownership": {
-    "brendon": "PRODUCT_DIRECTION_HIGH_VALUE_CREATIVE_JUDGMENT_MERGE_APPROVAL",
-    "nagatha": "PM_REVIEW_ACCEPTANCE_RECONCILIATION_BUNDLE_AND_MERGE_COORDINATION",
-    "skippy_grok_bots": "RUNTIME_ENGINEERING_AND_INTEGRATION",
-    "gpt_workers": "RESEARCH_EVALUATION_AUDIT_SYNTHESIS",
-    "chatgpt_work": "SCARCE_MULTI_SOURCE_AUTONOMOUS_RESEARCH",
-    "grok_build": "DETERMINISTIC_REPO_AND_TOOLING_WORK_NOT_SKIPPY_NOT_A_GROK_BOT"
+    "brendon": "PRODUCT_DIRECTION_PRIORITIES_CREATIVE_ACCEPTANCE_AND_CURRENT_AUTHORIZATION",
+    "current_agent": "AUTHORIZED_IMPLEMENTATION_VALIDATION_INTEGRATION_WITH_AVAILABLE_CAPABILITIES",
+    "other_agents": "ONLY_WHEN_ASSIGNED_AND_VERIFIED_AVAILABLE_UNDER_SESSION_RULES"
   },
   "governing_correction": "PROXY_EVIDENCE_IS_NOT_DEMONSTRATED_TRUTH",
-  "project_bootstrap": "radarsaint/dnd-solo/PROJECT_BOOTSTRAP.md",
+  "project_bootstrap": "radarsaint/dnd-solo/CONTRIBUTING.md",
   "project_understanding": "radarsaint/dnd-solo/docs/PROJECT_UNDERSTANDING.md",
   "agents_and_tools": "radarsaint/dnd-solo/coordination/AGENTS_AND_TOOLS.md",
   "context_inbox": {
@@ -42,8 +39,8 @@
     "issue": 115,
     "role": "UNRECONCILED_SEMANTIC_DELTA_INBOX_NOT_AUTHORITY_NOT_WORK_QUEUE"
   },
-  "context_backflow": "Substantial work must record context impact AND demonstrate that its consumer was invoked and accepted the result; unresolved semantic deltas require an actually dispatched Gardener pass, not only a status check. Dnd-solo issue #118 owns closure.",
+  "context_backflow": "DURABLE_SEMANTIC_CHANGES_RECONCILED_DIRECTLY_OR_RECORDED_IN_DND_SOLO_ISSUE_115; NO_MANDATORY_DISPATCH; ORDINARY_WORK_USES_OWNING_ISSUE_OR_PR",
   "gardener_state": "radarsaint/dnd-solo/coordination/context_state.json",
   "gardener_state_role": "SINGLE_SHARED_RESUMABILITY_CURSOR_NOT_KNOWLEDGE_STORE",
-  "verification_scope": "QUEUE_RESOLUTION_NOT_GARDENER_CHECKPOINT"
+  "verification_scope": "PROCEDURAL_AUTHORITY_ONLY; RESEARCH_SNAPSHOT_NOT_RESTAMPED"
 }

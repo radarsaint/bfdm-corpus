@@ -22,9 +22,9 @@ It preserves and makes researchable:
 
 ## Start here
 
-- **Project-wide GPT bootstrap:** `radarsaint/dnd-solo/PROJECT_BOOTSTRAP.md` on `dnd-solo` main. It starts with the living Project Brain, then reconciles live authority/current control, then enters the owning task; deeper agent/tool, research, history, and Gardener context is loaded progressively when relevant.
+- **Start with the task:** inspect live BFDM main, the owning issue/PR and relevant research/source contracts. For runtime development use [Dnd Solo CONTRIBUTING.md](https://github.com/radarsaint/dnd-solo/blob/main/CONTRIBUTING.md). No mandatory cross-repo bootstrap or named executor.
 - [PROJECT_CONTROL.md](PROJECT_CONTROL.md) — short current cross-project/research orientation.
-- [COORDINATION.md](COORDINATION.md) — shared truth, ownership, staleness, and handoff rules for `bfdm-corpus` + `dnd-solo`.
+- [COORDINATION.md](COORDINATION.md) — BFDM research authority and boundary with Dnd Solo.
 - [CORPUS_CHARTER.md](CORPUS_CHARTER.md) — project boundary and research layers.
 - [research/NEXT_HANDOFF.md](research/NEXT_HANDOFF.md) — current operational state, active PRs, and immediate next work.
 - [research/STATUS.md](research/STATUS.md) — current source and research status.

@@ -1,12 +1,12 @@
 # Project Control — BFDM corpus and research
 
-**Updated:** 2026-10-26  
+**Research snapshot:** 2026-10-26 (historical orientation; verify live task and research records)  
 **Canonical main inspected:** `bb7b2b2b5a2c9cec3a33a37147029eda03d4f321` (after #56: merged research on main and not doctrine)  
 **Sibling repo:** `radarsaint/dnd-solo`
 
-For substantial project work, start with `radarsaint/dnd-solo/PROJECT_BOOTSTRAP.md` on `dnd-solo` `main`. It routes to the shared durable mental model, agent/tool map, current-state controls, and the owning issue/PR. Do not use the retired context changelog as current memory.
+Start with the current task, live BFDM main, relevant source/research evidence and owning issue/PR. Use [COORDINATION.md](COORDINATION.md) for authority; for Kit development use live Dnd Solo CONTRIBUTING.md. No mandatory cross-repository bootstrap or named executor.
 
-This file is the **current BFDM state layer**, not the complete project memory. Do not duplicate the shared project brain in this repo.
+This file is a **dated BFDM orientation snapshot**, not the complete project memory. Do not duplicate the shared project brain in this repo.
 
 Legacy ChatGPT Project attachments are not corpus authority. The ten audited filenames, and the homes already verified on `dnd-solo` `main`, are listed in dnd-solo `docs/KIT_PROJECT_START_HERE.md`. Stage 4 remains hypothesis space.
 
@@ -39,15 +39,15 @@ At the inspected `main`:
 
 Use `research/NEXT_HANDOFF.md`, `research/STATUS.md`, and `research/RESEARCH_STATE.json` for detailed canonical state.
 
-## Current research posture
+## Research posture at the recorded October checkpoint
 
-**Continuity/actual-use repair comes first:** dnd-solo issue #118 tracks downstream-consumer acceptance. The coordination contract, Project Brain, Gardener checkpoint, and context-status checker are on canonical main after Brendon-approved merges of dnd-solo #113 (`aba505351edf61df62445a4961090b4839435dc6`), dnd-solo #117 (`ea74255559faa57dc2b044f01731f61e0f85079d`), and this repo's #39 (`c18796a2e988d91353707b33377c8ea0e670974d`). They are not proposed. A status-checker warning is not completion. Issue #118 G4 and C2 are accepted from comment 6068887374 and recorded on dnd-solo main by #119 (`6d97381210454654950fcb339f438a5d432cc9f1`). G5 repeatability remains unmet. G2's stated evidence is met: on 2026-10-09 the dnd-solo checker on main `e12b97fc925b2be9281fd11828b0bb61a964452f` (#120) reported `REVIEWED_CURRENT` / `CHECKPOINT_ONLY` against reviewed `cf3547e9`, with this repo still `54a20938` and inbox cursor `6065921827`. The Brain record is dnd-solo `7e4c75e8445338ff051cebd1b2175bfacf15e413`. G6 remains a manual Project-UI change.
+**Historical continuity evidence (not a prerequisite for independent work):** dnd-solo issue #118 tracks downstream-consumer acceptance. The coordination contract, Project Brain, Gardener checkpoint, and context-status checker are on canonical main after Brendon-approved merges of dnd-solo #113 (`aba505351edf61df62445a4961090b4839435dc6`), dnd-solo #117 (`ea74255559faa57dc2b044f01731f61e0f85079d`), and this repo's #39 (`c18796a2e988d91353707b33377c8ea0e670974d`). They are not proposed. A status-checker warning is not completion. Issue #118 G4 and C2 are accepted from comment 6068887374 and recorded on dnd-solo main by #119 (`6d97381210454654950fcb339f438a5d432cc9f1`). G5 repeatability remains unmet. G2's stated evidence is met: on 2026-10-09 the dnd-solo checker on main `e12b97fc925b2be9281fd11828b0bb61a964452f` (#120) reported `REVIEWED_CURRENT` / `CHECKPOINT_ONLY` against reviewed `cf3547e9`, with this repo still `54a20938` and inbox cursor `6065921827`. The Brain record is dnd-solo `7e4c75e8445338ff051cebd1b2175bfacf15e413`. G6 remains a manual Project-UI change.
 
 The BFDM research bottleneck is increasingly **epistemic rather than mechanical**. The first-tranche integrity staging from #38 is now on main. PR #28 merged as `a6a84d902a995e53b3ceb72bd535b909429493f9`: the contrast families and the Earthfall/Saturday tranche are on main, not doctrine, and not Kit-consumed. Further adversarial passes are new work. PR #27 merged as `305588490f0148169dd42ec0f9b35531423f6081`. Retrieval maintenance is on `main`. Do not redo it from a substrate branch.
 
-Friday ChatGPT Work should not be spent on broad ingestion, searchability, generic BFDM principles, human-object expansion, precedent infrastructure, GraphRAG, or final cognition design.
+Evidence-heavy investigations should not be spent on broad ingestion, searchability, generic BFDM principles, human-object expansion, precedent infrastructure, GraphRAG, or final cognition design.
 
-Highest-value Work targets are:
+Recorded research priorities at this checkpoint:
 
 1. semantically verify high-leverage derived propositions that are outside the finished 120;
 2. the first Earthfall/Saturday attack on those families is on main in `research/phase2/earthfall-saturday-crossformat-tranche-2026-10-25.md`; it is not certification, and a further attack is a new pass;
@@ -55,7 +55,7 @@ Highest-value Work targets are:
 4. reconstruct bounded failure -> diagnosis -> correction -> later-behavior trajectories;
 5. only after enough cases are semantically trusted, build structural contrast/recognition benchmarks.
 
-Every Work task should have a finite question, finite evidence domain, explicit stopping rule, scope limit, and invalidation condition.
+Every bounded research task should have a finite question, finite evidence domain, explicit stopping rule, scope limit, and invalidation condition.
 
 The finished first tranche is PR #38, merged as `2b68820d445e9f6d99d021463bfd76b2f7bb257d`. Do not duplicate those 120 reviews.
 
@@ -155,9 +155,9 @@ When research is proposed for runtime hardening, preserve the evidence/provenanc
 
 ## Start points
 
-For corpus/research state: this file -> `research/NEXT_HANDOFF.md` -> owning issue/PR.
+For corpus/research work: begin with the owning task, live main and relevant source contracts. Use `research/NEXT_HANDOFF.md` and current research records as dated orientation.
 
-For cross-agent protocol: `COORDINATION.md`.
+For current authority: `COORDINATION.md`.
 
 For machine-readable research state: `research/RESEARCH_STATE.json`.
 
