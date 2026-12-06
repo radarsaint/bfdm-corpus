@@ -1,61 +1,11 @@
-# AI / human handoff capsule
+# Continue substantial research work
 
-Use this at the end of substantial work. Keep it short enough that the next agent can actually read it.
+The owning issue or PR is the durable continuation record. No separate handoff artifact is required when it already records:
 
-```text
-HANDOFF
-Task:
-Owner/workstream:
+- Task, exact repository/ref/commit and finite evidence scope.
+- Findings: source fact, interpretation, confidence and limitations; preserve primary evidence.
+- Changes and verification (actual executed checks, failures or gaps).
+- Next concrete action or missing capability; no default external executor.
+- Context impact, if material: update the relevant control/Project Brain or record a semantic delta in Dnd Solo #115.
 
-Repos inspected:
-- repo:
-  branch/ref:
-  SHA:
-  inspected_at:
-
-Scope:
-- what this work did
-- what it explicitly did not do
-
-Findings / result:
-- strongest result first
-- distinguish executable fact, source fact, research inference, and proposal
-
-Changes made:
-- files / PR / issue
-- none, if read-only
-
-Verification:
-- tests / commands / source checks
-- failures or gaps
-
-Cross-repo impact:
-- none, or exact dependency/implication
-
-Unresolved:
-- only genuine unresolved questions
-
-Do not redo:
-- solved blockers or superseded paths the next agent is likely to restart
-
-Next action:
-- concrete action
-Next owner:
-- person/agent/workstream
-
-Context impact:
-- NONE | CONTROL | UNDERSTANDING | AGENTS_TOOLS | AUTHORITY
-
-Context delta:
-- only if impact is not NONE: what a future capable GPT would otherwise need Brendon to explain again
-
-Context persistence:
-- updated canonical file/path + commit/PR; OR
-- enqueued dnd-solo issue #115 comment ID; OR
-- none because impact is NONE
-END HANDOFF
-```
-
-If the task creates or changes a PR, put the durable handoff in the PR description or a top-level PR comment as appropriate.
-
-If durable project understanding changed, do not rely on chat history as the only copy.
+Resume by rechecking live main and the recorded task head. Preserve unique work and source provenance. Do not claim an unobserved downstream result or promote research automatically to runtime behavior.

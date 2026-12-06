@@ -200,7 +200,7 @@
   "friday_work_posture": {
     "bottleneck": "EPISTEMIC_TRUST_AND_ADVERSARIAL_RESEARCH",
     "top_jobs": [
-      "after verified Gardener activation, verify only current high-leverage research dependencies",
+      "verify current high-leverage research dependencies when relevant to the task",
       "semantic verification of Phase-2-critical dependency surface",
       "Earthfall/Saturday tranche is on main via PR #28; do not treat it as verified doctrine or as a restamp of PR #38",
       "restraint and negative-space research",
@@ -237,7 +237,7 @@
     "rule": "Archive/index accessibility does not certify BFDM-derived semantics or Kit player quality."
   },
   "priority_after_project_continuity": [
-    "FIRST: dnd-solo #118 Gardener actual invocation/reconciliation and cold-start consumption",
+    "CONTINUITY: Dnd Solo #118 records historical acceptance work; no mandatory activation gate for unrelated tasks",
     "ENGINEERING: BFDM #27 merged as 30558849. Do not redo retrieval maintenance.",
     "RESEARCH: first tranche of BFDM #38 is reviewed on main; do not restamp it; a further tranche is new work",
     "RESEARCH: BFDM #28 merged as a6a84d90; the Earthfall/Saturday tranche is on main, is not verified doctrine, and does not reclassify the finished PR #38 sample",
