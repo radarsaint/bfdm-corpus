@@ -4,7 +4,7 @@
 **Queue corrected:** 2026-10-26 against `main` `a12d854c9089b9565d59f08552c11e61f185a4d7`. The ready pull requests were merged. #29 was closed without merge and its branch was kept. This does not rewrite historical reports, and it does not advance the shared Gardener checkpoint.  
 **Canonical branch:** `main`
 
-This is the current operational handoff. Older dated handoffs/audits are historical unless this file explicitly points to them.
+This records the October queue checkpoint; verify live issues/PRs and later merged evidence before treating it as current. Current procedural authority is repository-root COORDINATION.md.
 
 ## Cross-repository coordination
 
@@ -26,9 +26,9 @@ The old audit branch is history. The gate that checks a pull request is `.github
 
 PR #37 merged as `fc3376c1fa3a02a5cda061768b172008352bd2dd`. `research/STRATEGIC_HANDOFF_2026-10-05.md` is a dated planning snapshot. It is not current direction and not historical BFDM evidence. The catalog ceiling it records, BCS-000172, is not current.
 
-## Friday ChatGPT Work queue
+## Recorded evidence-heavy research priorities
 
-Use scarce Work capacity for evidence-heavy investigations that ordinary GPT should not do interactively.
+Use available capabilities for bounded evidence-heavy investigations. Current task authorization and evidence govern execution, not provider or day of week.
 
 Priority order:
 
@@ -45,7 +45,7 @@ Wait until dependencies are satisfied before:
 - scaled context-blindfold studies;
 - precedent cards or retrieval systems.
 
-Wrong use of Work:
+Work not justified by the recorded research priorities:
 - human-object index expansion;
 - generic object lookup;
 - normal source checks;
@@ -53,7 +53,7 @@ Wrong use of Work:
 - GraphRAG/vector/reranker work;
 - final cognition architecture.
 
-Every Work run must have:
+Every bounded research investigation must have:
 - exact repo/PR refs;
 - finite evidence domain;
 - exact stopping rule;

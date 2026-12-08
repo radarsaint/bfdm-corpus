@@ -20,11 +20,19 @@ It preserves and makes researchable:
 - playtests, corrections, and postmortems;
 - derived research that remains traceable to source evidence.
 
+## Mandatory provenance gate — owner correction, 2026-12-08
+
+Shared-with-me access, folder membership, catalogue presence, participation in someone else's game, and previous AI classification do not establish Brendon's authorship or corpus eligibility. For Atlas inclusion, require positive evidence that material belongs to Brendon's creative projects: his own work or contributions by collaborators working within those projects. Unverified project affiliation fails closed; mere sharing is insufficient. Research must distinguish project membership, individual authorship, supervision, observed behavior, and player satisfaction. Unrelated third-party material is excluded; independently attributable editorial contributions may be retained as bounded context.
+
+**Owner clarification, 2026-12-08:** BCS-000141, 000148, 000149, 000173, 000174, 000185, 000188, 000192, 000193, 000194 and 000195 are contributions from DMs working under Brendon's direction on his projects. These eleven are eligible project evidence, not proof of Brendon's personal authorship or endorsement of individual decisions. This clarification supersedes the blanket sole-author interpretation of the October 9 attestation for those records. Preserve contributor identities where established; compare decisions and outcomes, including unsatisfying outcomes, without assuming any is optimal or that Brendon made it. Do not infer exact campaign placement or satisfaction from this confirmation alone.
+
+**BCS-000190 is withdrawn by the owner and is ineligible for all research immediately, regardless of merge status, branch, index, or historical catalog entry.** Never use its contents, cite it as evidence, map it, or re-ingest it; never reuse its ID. The physical removal/index rebuild is tracked in [PR #61](https://github.com/radarsaint/bfdm-corpus/pull/61). Until integrated and verified, treat any stale copy as invalid. Owner exclusions override older attestations. All current Atlas placements are provisional until positively verified; audit provenance before further semantic mapping or tranche extraction. The [authoritative Atlas Map Key](https://docs.google.com/document/d/1Cqq9Iy9_OKKZ5m3MHDsHgbb_q9gETX6jYcteJF04d8k/edit) records the corrected boundary.
+
 ## Start here
 
-- **Project-wide GPT bootstrap:** `radarsaint/dnd-solo/PROJECT_BOOTSTRAP.md` on `dnd-solo` main. It starts with the living Project Brain, then reconciles live authority/current control, then enters the owning task; deeper agent/tool, research, history, and Gardener context is loaded progressively when relevant.
+- **Start with the task:** inspect live BFDM main, the owning issue/PR and relevant research/source contracts. For runtime development use [Dnd Solo CONTRIBUTING.md](https://github.com/radarsaint/dnd-solo/blob/main/CONTRIBUTING.md). No mandatory cross-repo bootstrap or named executor.
 - [PROJECT_CONTROL.md](PROJECT_CONTROL.md) — short current cross-project/research orientation.
-- [COORDINATION.md](COORDINATION.md) — shared truth, ownership, staleness, and handoff rules for `bfdm-corpus` + `dnd-solo`.
+- [COORDINATION.md](COORDINATION.md) — BFDM research authority and boundary with Dnd Solo.
 - [CORPUS_CHARTER.md](CORPUS_CHARTER.md) — project boundary and research layers.
 - [research/NEXT_HANDOFF.md](research/NEXT_HANDOFF.md) — current operational state, active PRs, and immediate next work.
 - [research/STATUS.md](research/STATUS.md) — current source and research status.
