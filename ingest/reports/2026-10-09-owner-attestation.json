@@ -2,22 +2,22 @@
   "attested_on": "2026-10-09",
   "attested_by": "Brendon Faulkner",
   "basis_kind": "owner_attestation",
-  "before_unknown_authorship": 170,
-  "after_brendon_authorship": 170,
-  "records_corrected": 170,
-  "catalog_rows_updated": 170,
+  "before_unknown_authorship": 159,
+  "after_brendon_authorship": 159,
+  "records_corrected": 159,
+  "catalog_rows_updated": 159,
   "remaining_unknown_authorship_in_set": 0,
   "archival_provenance_status_counts": {
-    "PARTIAL": 147,
+    "PARTIAL": 136,
     "UNKNOWN": 9,
     "COMPLETE": 14
   },
-  "records_with_unresolved_archival_fields": 156,
+  "records_with_unresolved_archival_fields": 145,
   "records_with_complete_archival_lineage": 14,
   "unresolved_archival_field_counts": {
-    "locator.source_path": 138,
-    "source_relationship": 93,
-    "created_timestamp": 112,
+    "locator.source_path": 127,
+    "source_relationship": 88,
+    "created_timestamp": 104,
     "modified_timestamp": 92,
     "original_filename": 35,
     "locator.native_id": 18,
@@ -1819,60 +1819,6 @@
       ]
     },
     {
-      "corpus_id": "BCS-000141",
-      "metadata_path": "sources/empire-city/BCS-000141/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "The Drive owner and last modifier are Anthony S, not Brendon Faulkner. Do not assign the guide to Brendon from possession of the wider project.",
-      "removed_not_established_questions": [
-        "brendon_authorship"
-      ],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "locator.source_path"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/empire-city/BCS-000141/original/source.docx",
-          "sha256": "9fc12c278b3f5b0a8c3f0acb209c691438736f4eaa1914be9996be0a47a25428"
-        },
-        {
-          "path": "sources/empire-city/BCS-000141/source.md",
-          "sha256": "7cefc533d69df818ff0a44dcb1db0257830c338ede2215cebae61bee2ab09c3c"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000148",
-      "metadata_path": "sources/empire-city/BCS-000148/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "The Drive owner is addison19190. The last modifier is Brendon Faulkner. The draft note says 'edit after flocks are explained.' Neither fact assigns every sentence.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "locator.source_path"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/empire-city/BCS-000148/original/source.docx",
-          "sha256": "b547ccf1bc6f32b3fab70a74c31d51ec23bdb78b37b2df528dfaa54874589ec5"
-        },
-        {
-          "path": "sources/empire-city/BCS-000148/source.md",
-          "sha256": "08cf5a44286c3abde085e7bff827f198b5199ff3fb6fe0ec070b1973feceb6da"
-        }
-      ]
-    },
-    {
       "corpus_id": "BCS-000150",
       "metadata_path": "sources/empire-city/BCS-000150/metadata.json",
       "before_authorship_status": "UNKNOWN",
@@ -1896,172 +1842,6 @@
         {
           "path": "sources/empire-city/BCS-000150/source.md",
           "sha256": "b14767c7aeb3a9d98c93364582a524d860994da1ada1f08cf0e2c3a4da529145"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000173",
-      "metadata_path": "sources/empire-city/BCS-000173/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as Darrylynn Penney. The borough prose is not assigned to Brendon from ownership.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image1.png",
-          "sha256": "10ee9f29e40a2aa995dc88f926ca3ca1191577d4994aef18f46fbb86f8f7bff5"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image2.png",
-          "sha256": "2bf43aa3fc731f0a9f942defc6fb1c77f379c18647199722bea12d325a1947a4"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image3.png",
-          "sha256": "ee1740d038ed1fccd849572569f2ea3eec251032968eac0caa48e5bd21a4d755"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image4.png",
-          "sha256": "64b0f765b8ca1e52f07d46f05f78e5221e7ccae4fe001c170cef78f85254a172"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image5.png",
-          "sha256": "ab37ceb3b0d154cb5e3e9b4bc2dbda2e3809fc70b1758ec6df85269043f58b94"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image6.png",
-          "sha256": "d7250b6a043e020bbe0b2ac2c9030d2e143791d78c73d9522c2aca5ba014f87e"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image7.png",
-          "sha256": "7aa366080e69463abdb667aae1859dd7309c8159a5d6bd06c1359e3cd911c9d0"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image8.png",
-          "sha256": "21f3803e7a47697c5c4c5ad6f68ae753ed56a587106c3197919645ccc9bccbad"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image9.png",
-          "sha256": "a001297f5361623dd78cf3148f457b1147134adf8b669a671e7edd04ffec744f"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/assets/image10.png",
-          "sha256": "7df330eea78eea26b8e3ff59b6240b6cccb71f7f3a77e8a18022333b84cba20a"
-        },
-        {
-          "path": "sources/empire-city/BCS-000173/source.md",
-          "sha256": "eff2b92c144e541e4cce7926290157c09637c7e266b34e7b569f422f0c2e6b18"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000174",
-      "metadata_path": "sources/empire-city/BCS-000174/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as Anthony S. That matches the owner recorded for the Hampstead player guide and does not assign the module's sentences to Brendon.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image1.png",
-          "sha256": "be00b70ae226b4f07d4b11cb45ca7c7a94e67b0c42efbf181afff9a9d2325471"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image2.png",
-          "sha256": "cd59aac12186810ed5a8c639b17ac490d25013bde316d01bda756ca064c95923"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image3.png",
-          "sha256": "110a923fb3efe6516fb84652b4414a202bd8d47c260acb4f1b7435b8310314ae"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image4.png",
-          "sha256": "a787d19cec98c38c743ca09a6aaf82e3c1df2eaef946c2d79a1da824c76e593d"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image5.png",
-          "sha256": "19f29c9c4ef654f5966c692c98a1316b5bc5d76225de0e7ff8fedf2a622a6167"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image6.png",
-          "sha256": "b52e6b6809851d9140197ec08b1a68094513ea159487045868ff77f98cc59041"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image7.png",
-          "sha256": "c22f75a1c11ba206d508c0e164cdb28119d548084d98e31f54bdfad7681302bc"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image8.png",
-          "sha256": "31c40d0a6ee19332a142518efae4c8986ca5cfd73e147b7f3c1b61788ceea51f"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image9.png",
-          "sha256": "ba4f134209079089e9ef5ae4eab53280a753a42ad3055fd9b653b1ae2e2e542d"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image10.png",
-          "sha256": "c3193ebfd85312837864412d4d7885ef9524f3bf090ebe34f951d057c431ceff"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image11.png",
-          "sha256": "36468aaf113ca89e37e13097d9b9471a50340215b90acefed87db2207ebfc0ad"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image12.png",
-          "sha256": "714bcb91bb608ae7e5db2e8417d3809b7dcc6406df3059df927ebad0889ee2c5"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image13.png",
-          "sha256": "2162879649739806ed599cec2c1a61c0eb756ad83d5bc45a545c4c31e60a2059"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image14.png",
-          "sha256": "9e69fd1719b22acf0f26c5d3073db8c30b69db967ffb725494d8e51f43b12135"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image15.png",
-          "sha256": "263a8efd8b0ff94c98dc683ab84764b775e47dc5628b6901b58853c03d9cd7da"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image16.png",
-          "sha256": "a2f639b5d7dc69756d710da1020b39648a6d246cc2832d57a79cd471ffebe0f2"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image17.png",
-          "sha256": "8419f0f4e2f9f7c9bd1e2df426e9ba1d38a4c622303fbe838bcec6e0f9f5dc74"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image18.png",
-          "sha256": "a802d7feeff3c6ab3196aef667a445083ce184afa73df33bcd8db1d13e4d8993"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image19.png",
-          "sha256": "ad463fd33e150566d3bc03c2f2bbeee5e2b37e4f52b76e9f442ecbedd1ac81de"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/assets/image20.png",
-          "sha256": "2a3ae33bbe8170db105c91801eed2a7863258caeef0eaff79f43e33bfee8e154"
-        },
-        {
-          "path": "sources/empire-city/BCS-000174/source.md",
-          "sha256": "c31c81deb8a8934d9dbc8deeaaad39c56a77e73445923b9faa3856b06cdd9637"
         }
       ]
     },
@@ -2121,34 +1901,6 @@
       ]
     },
     {
-      "corpus_id": "BCS-000185",
-      "metadata_path": "sources/empire-city/BCS-000185/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as awesomeguy.vjr. That owner stays in project_ownership_context. The epilogue text does not name its author, so source authorship is UNKNOWN rather than OTHER_AUTHOR.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path",
-        "source_relationship"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/empire-city/BCS-000185/original/source.docx",
-          "sha256": "27773d70f4d7d391796bd0ca90fbd8962efe44f86159ddcf2440b15466a06c03"
-        },
-        {
-          "path": "sources/empire-city/BCS-000185/source.md",
-          "sha256": "95de27e77ba02a0fa6adfae680fcd51e4bda80f6f6a32a4070c0cb4512c0370a"
-        }
-      ]
-    },
-    {
       "corpus_id": "BCS-000187",
       "metadata_path": "sources/empire-city/BCS-000187/metadata.json",
       "before_authorship_status": "UNKNOWN",
@@ -2176,36 +1928,6 @@
         {
           "path": "sources/empire-city/BCS-000187/comments.jsonl",
           "sha256": "6b4e01a4d14ddad5806d57eefd6fb09e38a3f1610e803af6151782683691b278"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000188",
-      "metadata_path": "sources/later-play/BCS-000188/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as larahazboun. That owner stays in project_ownership_context. The character description does not name its author, so source authorship is UNKNOWN rather than OTHER_AUTHOR.",
-      "removed_not_established_questions": [
-        "brendon_authorship"
-      ],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path",
-        "source_relationship"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/later-play/BCS-000188/original/source.docx",
-          "sha256": "492c12edbd3dca5460d4648dfc173e143e0d759b3fa0e687c37aadfd3932ad48"
-        },
-        {
-          "path": "sources/later-play/BCS-000188/source.md",
-          "sha256": "7d9e7339490b6520dd6522ee1f492030094f72ac85bbd90158a3dfa253b30fd0"
         }
       ]
     },
@@ -2262,88 +1984,6 @@
         {
           "path": "sources/later-play/BCS-000191/source.md",
           "sha256": "e65ac6bd33343c7fa6627f64a25ff6605a69ed08d711613fbff76ceb5ff755a9"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000192",
-      "metadata_path": "sources/later-play/BCS-000192/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as bghooper88. A rulings sheet is not assigned to Brendon from an earlier triage label.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path",
-        "source_relationship"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/later-play/BCS-000192/original/source.xlsx",
-          "sha256": "ad1b929279bb7ae20339e56299adc14a0c4becc3196e3215730afd42359d69ec"
-        },
-        {
-          "path": "sources/later-play/BCS-000192/source.md",
-          "sha256": "03aca18ffa706c6e44017623f797d190ecc86eb37e6655435d98bd20254409b6"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000193",
-      "metadata_path": "sources/later-play/BCS-000193/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as jamesridgwayjr. The filename date is not a statement of who wrote each row.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/later-play/BCS-000193/original/source.xlsx",
-          "sha256": "ca90c070f318d3f8fea35dfb2f76c2abc48324c76f4c4fd2718dc9da94ad9ed8"
-        },
-        {
-          "path": "sources/later-play/BCS-000193/source.md",
-          "sha256": "759100740fdbc538a7824ca51d61ec8da7e5cfcac9133edce8c8508839cd04d1"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000194",
-      "metadata_path": "sources/later-play/BCS-000194/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as jswycislak.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/later-play/BCS-000194/original/source.xlsx",
-          "sha256": "6bab987896bdf0fa675b0ed5ea27374005e39d58b645a62ce7bdd3830757986c"
-        },
-        {
-          "path": "sources/later-play/BCS-000194/source.md",
-          "sha256": "c2c37529cd44b15ce03b51c7b8b870c80741c700ed8777a5ca00db85a0824487"
         }
       ]
     },
@@ -4685,35 +4325,6 @@
       ]
     },
     {
-      "corpus_id": "BCS-000149",
-      "metadata_path": "sources/roanoke/BCS-000149/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "The Drive owner and last modifier are Anthony S. The notes are first person about Gil and a town government. They are not assigned to Brendon.",
-      "removed_not_established_questions": [
-        "brendon_authorship"
-      ],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "locator.source_path",
-        "source_relationship"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/roanoke/BCS-000149/original/source.docx",
-          "sha256": "de75dc15fff63196b98cd664309eeba2715c862aa6ba8de30b7578cf3a78b9da"
-        },
-        {
-          "path": "sources/roanoke/BCS-000149/source.md",
-          "sha256": "486c25ecd946584a2639789c35d3c3eab7cd0176cbb67ec285df1207bb0212c6"
-        }
-      ]
-    },
-    {
       "corpus_id": "BCS-000181",
       "metadata_path": "sources/roanoke/BCS-000181/metadata.json",
       "before_authorship_status": "UNKNOWN",
@@ -4995,34 +4606,6 @@
         {
           "path": "sources/roanoke-s5-legends/BCS-000179/source.md",
           "sha256": "e3ba451ec522837ead76d0869de9e1ee7b676293eb1c615e2815ccaa2169cdfb"
-        }
-      ]
-    },
-    {
-      "corpus_id": "BCS-000195",
-      "metadata_path": "sources/roanoke-s5-legends/BCS-000195/metadata.json",
-      "before_authorship_status": "UNKNOWN",
-      "after_authorship_status": "BRENDON",
-      "creator": "Brendon Faulkner",
-      "copyright_owner": "Brendon Faulkner",
-      "attribution_basis_kind": "owner_attestation",
-      "attested_on": "2026-10-09",
-      "former_basis": "File search reports the owner as darknessemerald. The title says S5. Ownership is not Brendon.",
-      "removed_not_established_questions": [],
-      "archival_provenance_status": "PARTIAL",
-      "unresolved_archival_fields": [
-        "created_timestamp",
-        "locator.source_path",
-        "source_relationship"
-      ],
-      "representation_sha256": [
-        {
-          "path": "sources/roanoke-s5-legends/BCS-000195/original/source.xlsx",
-          "sha256": "517cf2c3b3e91ce473fabb210817c54b840c1de62f710a96f847fdcbdc0debf3"
-        },
-        {
-          "path": "sources/roanoke-s5-legends/BCS-000195/source.md",
-          "sha256": "0862de3a3793d78a9f8d7079564ba2806824a05ea3cc4f8783c8a87599a8002c"
         }
       ]
     },
@@ -5813,5 +5396,428 @@
       "reason": "Source-attribution error. Not Brendon's authored or contributed work. He participated in someone else's game once. The container, normalized text, export, and embedded asset were removed from current HEAD. The Google Drive file was not modified. Git history was not rewritten.",
       "record": "ingest/withdrawals/BCS-000190.md"
     }
-  ]
+  ],
+  "superseded_by_project_affiliation": {
+    "date": "2026-12-08",
+    "basis": "Owner clarification, 2026-12-08: contribution by DM(s) working under Brendon's direction on his projects; this establishes project affiliation, not Brendon's personal authorship, individual creator identity, copyright ownership, endorsement, or player satisfaction.",
+    "records": [
+      {
+        "corpus_id": "BCS-000141",
+        "metadata_path": "sources/empire-city/BCS-000141/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "The Drive owner and last modifier are Anthony S, not Brendon Faulkner. Do not assign the guide to Brendon from possession of the wider project.",
+        "removed_not_established_questions": [
+          "brendon_authorship"
+        ],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "locator.source_path"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/empire-city/BCS-000141/original/source.docx",
+            "sha256": "9fc12c278b3f5b0a8c3f0acb209c691438736f4eaa1914be9996be0a47a25428"
+          },
+          {
+            "path": "sources/empire-city/BCS-000141/source.md",
+            "sha256": "7cefc533d69df818ff0a44dcb1db0257830c338ede2215cebae61bee2ab09c3c"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000148",
+        "metadata_path": "sources/empire-city/BCS-000148/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "The Drive owner is addison19190. The last modifier is Brendon Faulkner. The draft note says 'edit after flocks are explained.' Neither fact assigns every sentence.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "locator.source_path"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/empire-city/BCS-000148/original/source.docx",
+            "sha256": "b547ccf1bc6f32b3fab70a74c31d51ec23bdb78b37b2df528dfaa54874589ec5"
+          },
+          {
+            "path": "sources/empire-city/BCS-000148/source.md",
+            "sha256": "08cf5a44286c3abde085e7bff827f198b5199ff3fb6fe0ec070b1973feceb6da"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000173",
+        "metadata_path": "sources/empire-city/BCS-000173/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as Darrylynn Penney. The borough prose is not assigned to Brendon from ownership.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image1.png",
+            "sha256": "10ee9f29e40a2aa995dc88f926ca3ca1191577d4994aef18f46fbb86f8f7bff5"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image2.png",
+            "sha256": "2bf43aa3fc731f0a9f942defc6fb1c77f379c18647199722bea12d325a1947a4"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image3.png",
+            "sha256": "ee1740d038ed1fccd849572569f2ea3eec251032968eac0caa48e5bd21a4d755"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image4.png",
+            "sha256": "64b0f765b8ca1e52f07d46f05f78e5221e7ccae4fe001c170cef78f85254a172"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image5.png",
+            "sha256": "ab37ceb3b0d154cb5e3e9b4bc2dbda2e3809fc70b1758ec6df85269043f58b94"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image6.png",
+            "sha256": "d7250b6a043e020bbe0b2ac2c9030d2e143791d78c73d9522c2aca5ba014f87e"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image7.png",
+            "sha256": "7aa366080e69463abdb667aae1859dd7309c8159a5d6bd06c1359e3cd911c9d0"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image8.png",
+            "sha256": "21f3803e7a47697c5c4c5ad6f68ae753ed56a587106c3197919645ccc9bccbad"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image9.png",
+            "sha256": "a001297f5361623dd78cf3148f457b1147134adf8b669a671e7edd04ffec744f"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/assets/image10.png",
+            "sha256": "7df330eea78eea26b8e3ff59b6240b6cccb71f7f3a77e8a18022333b84cba20a"
+          },
+          {
+            "path": "sources/empire-city/BCS-000173/source.md",
+            "sha256": "eff2b92c144e541e4cce7926290157c09637c7e266b34e7b569f422f0c2e6b18"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000174",
+        "metadata_path": "sources/empire-city/BCS-000174/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as Anthony S. That matches the owner recorded for the Hampstead player guide and does not assign the module's sentences to Brendon.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image1.png",
+            "sha256": "be00b70ae226b4f07d4b11cb45ca7c7a94e67b0c42efbf181afff9a9d2325471"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image2.png",
+            "sha256": "cd59aac12186810ed5a8c639b17ac490d25013bde316d01bda756ca064c95923"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image3.png",
+            "sha256": "110a923fb3efe6516fb84652b4414a202bd8d47c260acb4f1b7435b8310314ae"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image4.png",
+            "sha256": "a787d19cec98c38c743ca09a6aaf82e3c1df2eaef946c2d79a1da824c76e593d"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image5.png",
+            "sha256": "19f29c9c4ef654f5966c692c98a1316b5bc5d76225de0e7ff8fedf2a622a6167"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image6.png",
+            "sha256": "b52e6b6809851d9140197ec08b1a68094513ea159487045868ff77f98cc59041"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image7.png",
+            "sha256": "c22f75a1c11ba206d508c0e164cdb28119d548084d98e31f54bdfad7681302bc"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image8.png",
+            "sha256": "31c40d0a6ee19332a142518efae4c8986ca5cfd73e147b7f3c1b61788ceea51f"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image9.png",
+            "sha256": "ba4f134209079089e9ef5ae4eab53280a753a42ad3055fd9b653b1ae2e2e542d"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image10.png",
+            "sha256": "c3193ebfd85312837864412d4d7885ef9524f3bf090ebe34f951d057c431ceff"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image11.png",
+            "sha256": "36468aaf113ca89e37e13097d9b9471a50340215b90acefed87db2207ebfc0ad"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image12.png",
+            "sha256": "714bcb91bb608ae7e5db2e8417d3809b7dcc6406df3059df927ebad0889ee2c5"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image13.png",
+            "sha256": "2162879649739806ed599cec2c1a61c0eb756ad83d5bc45a545c4c31e60a2059"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image14.png",
+            "sha256": "9e69fd1719b22acf0f26c5d3073db8c30b69db967ffb725494d8e51f43b12135"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image15.png",
+            "sha256": "263a8efd8b0ff94c98dc683ab84764b775e47dc5628b6901b58853c03d9cd7da"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image16.png",
+            "sha256": "a2f639b5d7dc69756d710da1020b39648a6d246cc2832d57a79cd471ffebe0f2"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image17.png",
+            "sha256": "8419f0f4e2f9f7c9bd1e2df426e9ba1d38a4c622303fbe838bcec6e0f9f5dc74"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image18.png",
+            "sha256": "a802d7feeff3c6ab3196aef667a445083ce184afa73df33bcd8db1d13e4d8993"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image19.png",
+            "sha256": "ad463fd33e150566d3bc03c2f2bbeee5e2b37e4f52b76e9f442ecbedd1ac81de"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/assets/image20.png",
+            "sha256": "2a3ae33bbe8170db105c91801eed2a7863258caeef0eaff79f43e33bfee8e154"
+          },
+          {
+            "path": "sources/empire-city/BCS-000174/source.md",
+            "sha256": "c31c81deb8a8934d9dbc8deeaaad39c56a77e73445923b9faa3856b06cdd9637"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000185",
+        "metadata_path": "sources/empire-city/BCS-000185/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as awesomeguy.vjr. That owner stays in project_ownership_context. The epilogue text does not name its author, so source authorship is UNKNOWN rather than OTHER_AUTHOR.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path",
+          "source_relationship"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/empire-city/BCS-000185/original/source.docx",
+            "sha256": "27773d70f4d7d391796bd0ca90fbd8962efe44f86159ddcf2440b15466a06c03"
+          },
+          {
+            "path": "sources/empire-city/BCS-000185/source.md",
+            "sha256": "95de27e77ba02a0fa6adfae680fcd51e4bda80f6f6a32a4070c0cb4512c0370a"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000188",
+        "metadata_path": "sources/later-play/BCS-000188/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as larahazboun. That owner stays in project_ownership_context. The character description does not name its author, so source authorship is UNKNOWN rather than OTHER_AUTHOR.",
+        "removed_not_established_questions": [
+          "brendon_authorship"
+        ],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path",
+          "source_relationship"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/later-play/BCS-000188/original/source.docx",
+            "sha256": "492c12edbd3dca5460d4648dfc173e143e0d759b3fa0e687c37aadfd3932ad48"
+          },
+          {
+            "path": "sources/later-play/BCS-000188/source.md",
+            "sha256": "7d9e7339490b6520dd6522ee1f492030094f72ac85bbd90158a3dfa253b30fd0"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000192",
+        "metadata_path": "sources/later-play/BCS-000192/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as bghooper88. A rulings sheet is not assigned to Brendon from an earlier triage label.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path",
+          "source_relationship"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/later-play/BCS-000192/original/source.xlsx",
+            "sha256": "ad1b929279bb7ae20339e56299adc14a0c4becc3196e3215730afd42359d69ec"
+          },
+          {
+            "path": "sources/later-play/BCS-000192/source.md",
+            "sha256": "03aca18ffa706c6e44017623f797d190ecc86eb37e6655435d98bd20254409b6"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000193",
+        "metadata_path": "sources/later-play/BCS-000193/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as jamesridgwayjr. The filename date is not a statement of who wrote each row.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/later-play/BCS-000193/original/source.xlsx",
+            "sha256": "ca90c070f318d3f8fea35dfb2f76c2abc48324c76f4c4fd2718dc9da94ad9ed8"
+          },
+          {
+            "path": "sources/later-play/BCS-000193/source.md",
+            "sha256": "759100740fdbc538a7824ca51d61ec8da7e5cfcac9133edce8c8508839cd04d1"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000194",
+        "metadata_path": "sources/later-play/BCS-000194/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as jswycislak.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/later-play/BCS-000194/original/source.xlsx",
+            "sha256": "6bab987896bdf0fa675b0ed5ea27374005e39d58b645a62ce7bdd3830757986c"
+          },
+          {
+            "path": "sources/later-play/BCS-000194/source.md",
+            "sha256": "c2c37529cd44b15ce03b51c7b8b870c80741c700ed8777a5ca00db85a0824487"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000149",
+        "metadata_path": "sources/roanoke/BCS-000149/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "The Drive owner and last modifier are Anthony S. The notes are first person about Gil and a town government. They are not assigned to Brendon.",
+        "removed_not_established_questions": [
+          "brendon_authorship"
+        ],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "locator.source_path",
+          "source_relationship"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/roanoke/BCS-000149/original/source.docx",
+            "sha256": "de75dc15fff63196b98cd664309eeba2715c862aa6ba8de30b7578cf3a78b9da"
+          },
+          {
+            "path": "sources/roanoke/BCS-000149/source.md",
+            "sha256": "486c25ecd946584a2639789c35d3c3eab7cd0176cbb67ec285df1207bb0212c6"
+          }
+        ]
+      },
+      {
+        "corpus_id": "BCS-000195",
+        "metadata_path": "sources/roanoke-s5-legends/BCS-000195/metadata.json",
+        "before_authorship_status": "UNKNOWN",
+        "after_authorship_status": "BRENDON",
+        "creator": "Brendon Faulkner",
+        "copyright_owner": "Brendon Faulkner",
+        "attribution_basis_kind": "owner_attestation",
+        "attested_on": "2026-10-09",
+        "former_basis": "File search reports the owner as darknessemerald. The title says S5. Ownership is not Brendon.",
+        "removed_not_established_questions": [],
+        "archival_provenance_status": "PARTIAL",
+        "unresolved_archival_fields": [
+          "created_timestamp",
+          "locator.source_path",
+          "source_relationship"
+        ],
+        "representation_sha256": [
+          {
+            "path": "sources/roanoke-s5-legends/BCS-000195/original/source.xlsx",
+            "sha256": "517cf2c3b3e91ce473fabb210817c54b840c1de62f710a96f847fdcbdc0debf3"
+          },
+          {
+            "path": "sources/roanoke-s5-legends/BCS-000195/source.md",
+            "sha256": "0862de3a3793d78a9f8d7079564ba2806824a05ea3cc4f8783c8a87599a8002c"
+          }
+        ]
+      }
+    ]
+  }
 }

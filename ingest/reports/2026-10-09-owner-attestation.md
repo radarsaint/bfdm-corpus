@@ -4,21 +4,23 @@ Brendon Faulkner attested on 2026-10-09 that the source containers below are his
 Creator and copyright owner are recorded from that attestation.
 The attestation is not an inference from corpus content, Drive custody, or archival lineage.
 
-BCS-000190, Kore-A: THE CLOCK OF ETERNITY, was removed from this current-tree list on 2026-11-21. It is not his work. See `ingest/withdrawals/BCS-000190.md`. Counts below are the remaining attested containers, not the 2026-10-09 total of 171.
+BCS-000190, Kore-A: THE CLOCK OF ETERNITY, was removed from this current-tree list on 2026-11-21. It is not his work. See `ingest/withdrawals/BCS-000190.md`. Counts below are the current effective creator attestations, not the historical 2026-10-09 total of 171.
+
+The 2026-12-08 owner clarification supersedes sole-creator/copyright attribution for 11 records, retained as collaborative project evidence: BCS-000141, BCS-000148, BCS-000149, BCS-000173, BCS-000174, BCS-000185, BCS-000188, BCS-000192, BCS-000193, BCS-000194, BCS-000195. Individual authorship and copyright remain unresolved. The original rows are preserved in the JSON report under `superseded_by_project_affiliation`; the current list below contains the 159 still-effective creator attestations.
 
 ## Counts
 
-- Before: 170 containers with authorship status UNKNOWN
-- After: 170 containers with authorship status BRENDON
-- Catalog rows updated: 170
+- Before: 159 containers with authorship status UNKNOWN
+- After: 159 containers with authorship status BRENDON
+- Catalog rows updated: 159
 - Remaining UNKNOWN authorship in this set: 0
-- Containers that still have unresolved archival lineage: 156
+- Containers that still have unresolved archival lineage: 145
 - Containers with complete archival lineage: 14
 
 ## Validators
 
 - `python3 scripts/build_documents_sqlite.py`: 192 containers after BCS-000190 was withdrawn from current HEAD. The 2026-10-09 run, before that withdrawal, reported 193 containers, 99 comments, 90 revision bodies, integrity ok, foreign keys 0.
-- `python3 ingest/validate_ingest.py`: passed on 2026-10-09. Representation checksums matched. Index then had 171 owner-attestation rows with authorship BRENDON. Current attestation rows: 170.
+- `python3 ingest/validate_ingest.py`: passed on 2026-10-09. Representation checksums matched. Index then had 171 owner-attestation rows with authorship BRENDON. Current effective creator-attestation rows: 159.
 - `python3 registry/validate_registry.py`: passed.
 - `python3 scripts/validate_source_history.py`: passed.
 - `python3 scripts/validate_model_index.py`: passed.
@@ -30,13 +32,13 @@ Source bytes, locators, representation hashes, dates, and evidence-claim confide
 
 These gaps stay unresolved. They are not authorship.
 
-- `created_timestamp`: 112
+- `created_timestamp`: 104
 - `locator.native_id`: 18
-- `locator.source_path`: 138
+- `locator.source_path`: 127
 - `locator.url`: 18
 - `modified_timestamp`: 92
 - `original_filename`: 35
-- `source_relationship`: 93
+- `source_relationship`: 88
 
 ## Changed records
 
@@ -89,21 +91,12 @@ These gaps stay unresolved. They are not authorship.
 - `BCS-000075` sources/empire-city/BCS-000075/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
 - `BCS-000131` sources/empire-city/BCS-000131/metadata.json — archival `PARTIAL`; unresolved: locator.source_path, source_relationship
 - `BCS-000140` sources/empire-city/BCS-000140/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
-- `BCS-000141` sources/empire-city/BCS-000141/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
-- `BCS-000148` sources/empire-city/BCS-000148/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
 - `BCS-000150` sources/empire-city/BCS-000150/metadata.json — archival `PARTIAL`; unresolved: locator.source_path, source_relationship
-- `BCS-000173` sources/empire-city/BCS-000173/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
-- `BCS-000174` sources/empire-city/BCS-000174/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
 - `BCS-000175` sources/empire-city/BCS-000175/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
 - `BCS-000184` sources/empire-city/BCS-000184/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path, source_relationship
-- `BCS-000185` sources/empire-city/BCS-000185/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path, source_relationship
 - `BCS-000187` sources/empire-city/BCS-000187/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
-- `BCS-000188` sources/later-play/BCS-000188/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path, source_relationship
 - `BCS-000189` sources/later-play/BCS-000189/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path, source_relationship
 - `BCS-000191` sources/later-play/BCS-000191/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path, source_relationship
-- `BCS-000192` sources/later-play/BCS-000192/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path, source_relationship
-- `BCS-000193` sources/later-play/BCS-000193/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
-- `BCS-000194` sources/later-play/BCS-000194/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
 - `BCS-000017` sources/roanoke/BCS-000017/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, modified_timestamp, locator.native_id, locator.url, source_relationship
 - `BCS-000018` sources/roanoke/BCS-000018/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, modified_timestamp, locator.source_path, source_relationship
 - `BCS-000019` sources/roanoke/BCS-000019/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, modified_timestamp, locator.native_id, locator.url, source_relationship
@@ -171,7 +164,6 @@ These gaps stay unresolved. They are not authorship.
 - `BCS-000139` sources/roanoke/BCS-000139/metadata.json — archival `PARTIAL`; unresolved: locator.source_path, source_relationship
 - `BCS-000143` sources/roanoke/BCS-000143/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
 - `BCS-000146` sources/roanoke/BCS-000146/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
-- `BCS-000149` sources/roanoke/BCS-000149/metadata.json — archival `PARTIAL`; unresolved: locator.source_path, source_relationship
 - `BCS-000181` sources/roanoke/BCS-000181/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
 - `BCS-000113` sources/roanoke-s5-legends/BCS-000113/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
 - `BCS-000114` sources/roanoke-s5-legends/BCS-000114/metadata.json — archival `PARTIAL`; unresolved: locator.source_path
@@ -183,7 +175,6 @@ These gaps stay unresolved. They are not authorship.
 - `BCS-000177` sources/roanoke-s5-legends/BCS-000177/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
 - `BCS-000178` sources/roanoke-s5-legends/BCS-000178/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
 - `BCS-000179` sources/roanoke-s5-legends/BCS-000179/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path
-- `BCS-000195` sources/roanoke-s5-legends/BCS-000195/metadata.json — archival `PARTIAL`; unresolved: created_timestamp, locator.source_path, source_relationship
 - `BCS-000104` sources/roanoke-s5-legends/google-sites/arcanian-house-rules/metadata.json — archival `PARTIAL`; unresolved: original_filename, created_timestamp, modified_timestamp, locator.source_path, source_relationship
 - `BCS-000110` sources/roanoke-s5-legends/google-sites/arcanian-monk-options/metadata.json — archival `PARTIAL`; unresolved: original_filename, created_timestamp, modified_timestamp, locator.source_path
 - `BCS-000108` sources/roanoke-s5-legends/google-sites/arcanian-server-rules/metadata.json — archival `PARTIAL`; unresolved: original_filename, created_timestamp, modified_timestamp, locator.source_path, source_relationship

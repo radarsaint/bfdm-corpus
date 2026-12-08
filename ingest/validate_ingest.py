@@ -245,6 +245,16 @@ def validate_sqlite(repo: Path, errors: list[str], warnings: list[str]) -> set[s
                 fail(errors, f"{corpus_id}: index creator/copyright_owner is not Brendon Faulkner")
             if status == archival_status:
                 fail(errors, f"{corpus_id}: index copied archival provenance onto authorship")
+        for table in ("source_containers", "source_fts", "revision_fts", "comments_fts"):
+            if conn.execute(f"SELECT 1 FROM {table} WHERE corpus_id = ?", ("BCS-000190",)).fetchone():
+                fail(errors, f"withdrawn source BCS-000190 present in {table}")
+        for cid in {"BCS-000141", "BCS-000148", "BCS-000149", "BCS-000173", "BCS-000174", "BCS-000185", "BCS-000188", "BCS-000192", "BCS-000193", "BCS-000194", "BCS-000195"}:
+            indexed = conn.execute(
+                "SELECT authorship_status, creator, copyright_owner, attribution_basis_kind "
+                "FROM source_containers WHERE corpus_id = ?", (cid,),
+            ).fetchone()
+            if indexed != ("COLLABORATIVE", None, None, "project_affiliation_attestation"):
+                fail(errors, f"{cid}: stale collaborator attribution in SQLite")
         return db_bcs
     finally:
         conn.close()
@@ -281,6 +291,15 @@ def main() -> int:
     metadata = validate_metadata(repo, errors, warnings)
     db_bcs = validate_sqlite(repo, errors, warnings)
     validate_temp_files(repo, errors)
+    if "BCS-000190" in catalog_ids or "BCS-000190" in metadata:
+        fail(errors, "withdrawn source BCS-000190 must never be re-admitted")
+    for cid in {"BCS-000141", "BCS-000148", "BCS-000149", "BCS-000173", "BCS-000174", "BCS-000185", "BCS-000188", "BCS-000192", "BCS-000193", "BCS-000194", "BCS-000195"}:
+        row = catalog_by_id.get(cid, {})
+        meta = metadata.get(cid, {}).get("authorship", {})
+        if (row.get("authorship"), row.get("creator"), row.get("copyright_owner"), row.get("attribution_basis_kind")) != ("COLLABORATIVE", None, None, "project_affiliation_attestation"):
+            fail(errors, f"{cid}: stale collaborator attribution in catalog")
+        if (meta.get("status"), meta.get("creator"), meta.get("copyright_owner"), meta.get("attribution", {}).get("basis_kind")) != ("COLLABORATIVE", None, None, "project_affiliation_attestation"):
+            fail(errors, f"{cid}: stale collaborator attribution in metadata")
 
     for cid, meta in metadata.items():
         if cid not in catalog_ids:

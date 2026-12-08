@@ -135,7 +135,7 @@ class PR40RepairTest(unittest.TestCase):
             self.assertEqual(metadata(corpus_id)["native_dates"]["modified"], modified)
 
     def test_authorship_is_not_inferred_from_ownership(self):
-        attested = ["BCS-000180", "BCS-000185", "BCS-000187", "BCS-000188"]
+        attested = ["BCS-000180", "BCS-000187"]
         for corpus_id in attested:
             meta = metadata(corpus_id)
             authorship = meta["authorship"]

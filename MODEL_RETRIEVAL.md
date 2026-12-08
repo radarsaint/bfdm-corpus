@@ -113,3 +113,7 @@ Examples:
 Each term row contains the normalized token, the number of messages containing it, and the exact message shard filenames where it occurs. Fetch only those shards, then inspect the complete message rows and adjacent context.
 
 This routing index gives a GitHub-connected model a direct retrieval path even when repository code search is unavailable, stale, or returns no results.
+
+## Current provenance gate for document retrieval (2026-12-08)
+
+Before using any pinned, cached, or historical source snapshot, intersect document candidates with the live main catalogue and the owner's current exclusions in README.md and ingest/withdrawals. Fail closed if live eligibility cannot be established. Never select BCS-000190, including via old indexes, full-text matches, links, source locators, or open PRs. A source's project affiliation is separate from individual creator, copyright, endorsement, and observed satisfaction. The eleven owner-clarified DM contributions have `COLLABORATIVE` status and `project_affiliation_attestation`; unknown individual creator and copyright stay null. Do not use stale `BRENDON` metadata on older snapshots as evidence of personal authorship. Validate the current hydrated document index with `python ingest/validate_ingest.py` before use.

@@ -15,20 +15,32 @@
     "modified": "2021-08-18T18:37:07.755Z"
   },
   "authorship": {
-    "status": "BRENDON",
-    "basis": "Direct owner attestation by Brendon Faulkner on 2026-10-09: he is the creator and copyright owner of this work. This is an owner-declared fact. It is not an inference from Drive ownership, file location, last modifier, inclusion in a project, or from missing archival lineage.",
+    "status": "COLLABORATIVE",
+    "basis": "Owner clarification, 2026-12-08: contribution by DM(s) working under Brendon's direction on his projects; this establishes project affiliation, not Brendon's personal authorship, individual creator identity, copyright ownership, endorsement, or player satisfaction.",
     "project_ownership_context": "Drive owner reported by file search: Darrylynn Penney.",
-    "creator": "Brendon Faulkner",
-    "copyright_owner": "Brendon Faulkner",
+    "creator": null,
+    "copyright_owner": null,
     "attribution": {
-      "basis_kind": "owner_attestation",
+      "basis_kind": "project_affiliation_attestation",
       "attested_by": "Brendon Faulkner",
-      "attested_on": "2026-10-09",
-      "scope": "creator_and_copyright_owner"
+      "attested_on": "2026-12-08",
+      "scope": "project_membership_only"
     },
     "superseded_authorship_record": {
       "former_status": "UNKNOWN",
       "former_basis": "File search reports the owner as Darrylynn Penney. The borough prose is not assigned to Brendon from ownership."
+    },
+    "superseded_owner_attestation": {
+      "status": "BRENDON",
+      "basis": "Direct owner attestation by Brendon Faulkner on 2026-10-09: he is the creator and copyright owner of this work. This is an owner-declared fact. It is not an inference from Drive ownership, file location, last modifier, inclusion in a project, or from missing archival lineage.",
+      "creator": "Brendon Faulkner",
+      "copyright_owner": "Brendon Faulkner",
+      "attribution": {
+        "basis_kind": "owner_attestation",
+        "attested_by": "Brendon Faulkner",
+        "attested_on": "2026-10-09",
+        "scope": "creator_and_copyright_owner"
+      }
     }
   },
   "archival_provenance": {
@@ -169,6 +181,11 @@
         "question": "live_use",
         "status": "NOT_ESTABLISHED",
         "basis": "Preserving this file does not show that it was run at the table."
+      },
+      {
+        "question": "individual_creator_and_copyright",
+        "status": "NOT_ESTABLISHED",
+        "basis": "The owner clarified project affiliation only; verify individual passage attribution separately."
       }
     ]
   },

@@ -24,9 +24,11 @@ def load_records(repo: Path) -> dict[str, dict]:
         if not base.exists():
             continue
         for path in base.glob("**/metadata.json"):
+            if path.parent.name == "BCS-000190":
+                continue
             meta = json.loads(path.read_text(encoding="utf-8"))
             cid = meta.get("corpus_id")
-            if isinstance(cid, str):
+            if isinstance(cid, str) and cid != "BCS-000190":
                 records[cid] = meta
     return records
 

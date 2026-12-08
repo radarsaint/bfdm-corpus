@@ -97,7 +97,11 @@ def container_created_at(meta: dict) -> str | None:
 def load_records(repo: Path) -> list[tuple[Path, dict]]:
     records = []
     for meta_path in sorted((repo / "sources").glob("**/metadata.json")):
+        if meta_path.parent.name == "BCS-000190":
+            raise ValueError("withdrawn source BCS-000190 cannot be indexed")
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        if meta.get("corpus_id") == "BCS-000190":
+            raise ValueError("withdrawn source BCS-000190 cannot be indexed")
         records.append((meta_path, meta))
     return records
 

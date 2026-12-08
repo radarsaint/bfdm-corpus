@@ -126,10 +126,33 @@ class OwnerAttestationTest(unittest.TestCase):
                 else meta.get("authorship")
             )
             == "COLLABORATIVE"
+            and meta.get("authorship", {}).get("attribution", {}).get("basis_kind") != "project_affiliation_attestation"
         ]
         self.assertEqual(len(collaborative), 5)
         for meta in collaborative:
             self.assertNotIn("attribution", meta["authorship"])
+
+    def test_collaborator_project_affiliation_is_not_creator_attestation(self):
+        expected = {"BCS-000141", "BCS-000148", "BCS-000149", "BCS-000173", "BCS-000174", "BCS-000185", "BCS-000188", "BCS-000192", "BCS-000193", "BCS-000194", "BCS-000195"}
+        self.assertEqual(
+            {r["corpus_id"] for r in self.report["superseded_by_project_affiliation"]["records"]},
+            expected,
+        )
+        for cid in expected:
+            a = metadata(cid)["authorship"]
+            self.assertEqual(a["status"], "COLLABORATIVE")
+            self.assertIsNone(a["creator"])
+            self.assertIsNone(a["copyright_owner"])
+            self.assertEqual(a["attribution"]["basis_kind"], "project_affiliation_attestation")
+            c = catalog_row(cid)
+            self.assertEqual(c["authorship"], "COLLABORATIVE")
+            self.assertIsNone(c["creator"])
+            self.assertIsNone(c["copyright_owner"])
+            indexed = self.conn.execute(
+                "SELECT authorship_status, creator, copyright_owner, attribution_basis_kind "
+                "FROM source_containers WHERE corpus_id = ?", (cid,),
+            ).fetchone()
+            self.assertEqual(tuple(indexed), ("COLLABORATIVE", None, None, "project_affiliation_attestation"))
 
     def test_superseded_record_is_not_the_live_status(self):
         meta = metadata("BCS-000149")
