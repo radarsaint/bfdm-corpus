@@ -1,7 +1,7 @@
 # Project Control — BFDM corpus and research
 
 **Research snapshot:** 2026-10-26 (historical orientation; verify live task and research records)  
-**Canonical main inspected:** `bb7b2b2b5a2c9cec3a33a37147029eda03d4f321` (after #56: merged research on main and not doctrine)  
+**Canonical main inspected:** `23fb253f9dc94dc62dd54e88172352b86771be65` (after #64: collaborator attribution clarification and retrieval guard)  
 **Sibling repo:** `radarsaint/dnd-solo`
 
 Start with the current task, live BFDM main, relevant source/research evidence and owning issue/PR. Use [COORDINATION.md](COORDINATION.md) for authority; for Kit development use live Dnd Solo CONTRIBUTING.md. No mandatory cross-repository bootstrap or named executor.
@@ -25,7 +25,7 @@ Kit is one consumer.
 At the inspected `main`:
 
 - PR #40 merged on 2026-10-08: **195 canonical BCS catalog records through BCS-000195**, with **193 indexed source containers** (BCS-000059 context-only, BCS-000068 excerpt-only);
-- PR #41 merged: Brendon attested 2026-10-09 that the 171 containers previously UNKNOWN authorship are his work. Those records are now BRENDON via owner_attestation. Archival lineage gaps remain unresolved and distinct from authorship. See ingest/reports/2026-10-09-owner-attestation.md.
+- PR #41 merged: Brendon attested 2026-10-09 that the containers previously UNKNOWN authorship are his work. Those records were BRENDON via owner_attestation. On 2026-12-08 (#64) the owner clarified that eleven of them (BCS-000141, BCS-000148, BCS-000149, BCS-000173, BCS-000174, BCS-000185, BCS-000188, BCS-000192, BCS-000193, BCS-000194, BCS-000195) are collaborative project evidence; sole-creator/copyright attribution is superseded and individual authorship/copyright remain unresolved. BCS-000190 was withdrawn. Current effective creator attestations: 159. See ingest/reports/2026-10-09-owner-attestation.md. Archival lineage gaps remain unresolved and distinct from authorship.
 - Discord model-facing retrieval is complete and validated;
 - historical Drive/source integration and the scoped high-priority archive-completion pass are landed; the repaired index includes searchable comments and preserved revision bodies, but inaccessible historical revisions remain unfetched;
 - Earthfall and Saturday D&D workbench recoveries are canonical but partial; historical revision bodies, Rowing Oak guide images, the separate Bodfish Google Site, and other named missing sources remain explicitly capability-blocked;
