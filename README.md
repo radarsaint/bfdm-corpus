@@ -20,6 +20,12 @@ It preserves and makes researchable:
 - playtests, corrections, and postmortems;
 - derived research that remains traceable to source evidence.
 
+## Mandatory provenance gate — owner correction, 2026-12-08
+
+Shared-with-me access, folder membership, catalogue presence, participation in someone else's game, and previous AI classification do not establish Brendon's authorship or corpus eligibility. For the Atlas, research tranches and Kit evidence, require positive evidence of Brendon's own creative work or a specifically attributable contribution. Unverified ownership fails closed: exclude pending verification. Third-party material is not a creative territory; where an independently attributable contribution is preserved, surrounding third-party text is context only.
+
+**BCS-000190 is withdrawn by the owner and is ineligible for all research immediately, regardless of merge status, branch, index, or historical catalog entry.** Never use its contents, cite it as evidence, map it, or re-ingest it; never reuse its ID. The physical removal/index rebuild is tracked in [PR #61](https://github.com/radarsaint/bfdm-corpus/pull/61). Until integrated and verified, treat any stale copy as invalid. Owner exclusions override older attestations. All current Atlas placements are provisional until positively verified; audit provenance before further semantic mapping or tranche extraction. The [authoritative Atlas Map Key](https://docs.google.com/document/d/1Cqq9Iy9_OKKZ5m3MHDsHgbb_q9gETX6jYcteJF04d8k/edit) records the corrected boundary.
+
 ## Start here
 
 - **Start with the task:** inspect live BFDM main, the owning issue/PR and relevant research/source contracts. For runtime development use [Dnd Solo CONTRIBUTING.md](https://github.com/radarsaint/dnd-solo/blob/main/CONTRIBUTING.md). No mandatory cross-repo bootstrap or named executor.
