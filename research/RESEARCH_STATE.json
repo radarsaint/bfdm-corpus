@@ -220,8 +220,8 @@
     "merged_pr": 40,
     "merge_commit": "dc0d558188c3e492f69c34a8e278e0cf9e17373b",
     "canonical_bcs_range": "BCS-000001-BCS-000195",
-    "catalog_identity_count": 195,
-    "indexed_source_container_count": 193,
+    "catalog_identity_count": 194,
+    "indexed_source_container_count": 192,
     "context_only_exclusion": "BCS-000059",
     "excerpt_without_source_container": "BCS-000068",
     "preserved_indexed_comments": 99,
@@ -234,7 +234,9 @@
       "partial Earthfall and Saturday D&D Project histories",
       "other known-source gaps"
     ],
-    "rule": "Archive/index accessibility does not certify BFDM-derived semantics or Kit player quality."
+    "rule": "Archive/index accessibility does not certify BFDM-derived semantics or Kit player quality.",
+    "withdrawn_attribution_error": "BCS-000190",
+    "withdrawal_record": "ingest/withdrawals/BCS-000190.md"
   },
   "priority_after_project_continuity": [
     "CONTINUITY: Dnd Solo #118 records historical acceptance work; no mandatory activation gate for unrelated tasks",
